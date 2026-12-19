@@ -123,6 +123,8 @@ lossless compression.
 
 ## How it was made
 
+Code, raw results and reproduction steps: [github.com/Hobglobin/muse-glimmer-pruned](https://github.com/Hobglobin/muse-glimmer-pruned).
+
 1. **Profile.** FFN activations were recorded on 104,545 tokens of calibration text: GSM8K train, MBPP, UltraChat,
    odd-numbered HumanEval tasks and synthetic contract extraction. None of these overlap the evaluation sets above.
 2. **Allocate.** For each layer and keep fraction, we measured how much of the layer's activation the dropped neurons
@@ -180,3 +182,5 @@ plus drafter under a memory limit.
 | `llama-cpp-muse-glimmer-per-layer-ffn.patch` | loader patch for per-layer FFN widths |
 | `kept_neurons.json` | kept neuron indices per layer |
 | `LICENSE`, `USAGE_POLICY.md` | from the original model |
+
+Source code and experiment data: [github.com/Hobglobin/muse-glimmer-pruned](https://github.com/Hobglobin/muse-glimmer-pruned).
