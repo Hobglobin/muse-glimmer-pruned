@@ -1,0 +1,9 @@
+{"name": "official, no drafter, ub 512", "n_off": 0, "ub": 512, "vram_mib": 15227, "prompt_tokens": 512, "ttft_ms": 137.381}
+{"name": "official, no drafter, ub 512", "n_off": 0, "ub": 512, "vram_mib": 15227, "prompt_tokens": 2048, "ttft_ms": 508.912}
+{"name": "official, no drafter, ub 512", "n_off": 0, "ub": 512, "vram_mib": 15227, "prompt_tokens": 6144, "ttft_ms": 1359.437}
+{"name": "slim + DFlash-2, ub 64 (recommended)", "n_off": 3, "ub": 64, "vram_mib": 15859, "prompt_tokens": 512, "ttft_ms": 333.645}
+{"name": "slim + DFlash-2, ub 64 (recommended)", "n_off": 3, "ub": 64, "vram_mib": 15859, "prompt_tokens": 2048, "ttft_ms": 1269.001}
+{"name": "slim + DFlash-2, ub 64 (recommended)", "n_off": 3, "ub": 64, "vram_mib": 15859, "prompt_tokens": 6144, "ttft_ms": 3584.281}
+{"name": "slim + DFlash-2, ub 128", "n_off": 4, "ub": 128, "vram_mib": 15855, "prompt_tokens": 512, "ttft_ms": 274.497}
+{"name": "slim + DFlash-2, ub 128", "n_off": 4, "ub": 128, "vram_mib": 15855, "prompt_tokens": 2048, "ttft_ms": 1015.902}
+{"name": "slim + DFlash-2, ub 128", "n_off": 4, "ub": 128, "vram_mib": 15855, "prompt_tokens": 6144, "ttft_ms": 2818.258}

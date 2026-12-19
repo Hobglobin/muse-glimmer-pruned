@@ -1,0 +1,11 @@
+torch==2.14.1
+transformers==5.27.1
+accelerate==1.16.0
+datasets==5.2.0
+safetensors==0.8.0
+triton==3.8.0
+numpy==2.5.5
+scikit-learn==1.10.0
+kernels==0.19.3
+huggingface-hub==2.8.0
+# gguf: install from the llama.cpp checkout (pip install -e third_party/llama.cpp/gguf-py)
